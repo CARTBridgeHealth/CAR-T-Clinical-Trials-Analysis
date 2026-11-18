@@ -1,0 +1,8 @@
+{
+  "autoimmune_total": 305,
+  "in_vivo": 24,
+  "in_vivo_pct": 8,
+  "since_2025_total": 165,
+  "in_vivo_since_2025": 24,
+  "method": "Keyword match (in vivo, LNP, circular RNA) in title, interventions and arm text. Approximate; mRNA excluded because ex vivo mRNA products are not in vivo."
+}
