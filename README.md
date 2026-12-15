@@ -1,5 +1,7 @@
 # CAR-T Clinical Trials & Treatment Analysis Pipeline
 
+<p align="center"><img src="assets/logo/car-t-bridge-logo-600.png" width="300" alt="CAR-T Bridge"></p>
+
 [![Monthly Data Update](https://github.com/CARTBridgeHealth/CAR-T-Clinical-Trials-Analysis/actions/workflows/monthly_update.yml/badge.svg)](https://github.com/CARTBridgeHealth/CAR-T-Clinical-Trials-Analysis/actions/workflows/monthly_update.yml)
 [![Deploy to Pages](https://github.com/CARTBridgeHealth/CAR-T-Clinical-Trials-Analysis/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/CARTBridgeHealth/CAR-T-Clinical-Trials-Analysis/actions/workflows/pages/pages-build-deployment)
 
