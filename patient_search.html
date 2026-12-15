@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CAR-T by Condition — CARTBridge Health</title>
+<link rel="icon" type="image/png" href="assets/logo/car-t-bridge-icon-64.png">
 <style>
 :root {
   --ink:#0f172a; --muted:#64748b; --card:#ffffff; --bg:#f8fafc; --border:#e2e8f0;
@@ -26,6 +27,8 @@ a { color: var(--blue); }
 .topbar { background:#0f172a; color:#fff; height:52px; padding:0 16px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:10; }
 .topbar a { color:#fff; text-decoration:none; font-weight:700; }
 .topbar a span { color:#34d399; }
+.topbar a { display:flex; align-items:center; gap:10px; font-family:"Segoe UI", system-ui, -apple-system, sans-serif; font-size:18px; letter-spacing:-0.3px; }
+.topbar-mark { height:38px; width:38px; }
 .lang-btn { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2); color:#fff; padding:5px 12px; border-radius:6px; font-size:12px; cursor:pointer; }
 main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
 h1 { font-size: 24px; margin-bottom: 6px; }
@@ -63,7 +66,7 @@ footer p + p { margin-top:6px; }
 </head>
 <body>
 <header class="topbar">
-  <a href="index.html">CART<span>Bridge</span></a>
+  <a href="index.html"><img class="topbar-mark" src="assets/logo/car-t-bridge-header-patient.png" alt="" width="38" height="38">CART<span>Bridge</span></a>
   <button class="lang-btn" id="langBtn" type="button">中文 / EN</button>
 </header>
 
@@ -86,6 +89,7 @@ footer p + p { margin-top:6px; }
   </section>
 
   <footer>
+    <img src="assets/logo/car-t-bridge-icon-64.png" alt="CAR-T Bridge" width="32" height="32" style="display:block;margin:0 auto 8px">
     <p id="t-disc1"></p>
     <p id="t-disc2"></p>
     <p id="t-data"></p>
