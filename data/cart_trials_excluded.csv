@@ -110,7 +110,7 @@ NCT04359784,related,"rule: CAR-T mentioned, not an intervention",Anakinra for th
 NCT04390542,related,"rule: CAR-T mentioned, not an intervention",Intervention for Caregivers of Patients Undergoing HSCT or CAR T-cell Therapy,WITHDRAWN
 NCT04409314,related,rule: observational study of CAR-T,Hypoxia-Specific Imaging to Predict Outcomes of Chimeric Antigen Receptor T-cell Therapy,COMPLETED
 NCT04410900,related,"rule: CAR-T mentioned, not an intervention",Vaccine Responsiveness After CAR-T Cell Therapy,COMPLETED
-NCT04442022,related,"rule: CAR-T mentioned, not an intervention",A Study of Rituximab-Gemcitabine-Dexamethasone-Platinum (R-GDP) With or Without Selinexor in Patients With Relapsed/Refractory Diffuse Large B-cell Lymphoma,ACTIVE_NOT_RECRUITING
+NCT04442022,related,"rule: CAR-T mentioned, not an intervention",A Study of Rituximab-Gemcitabine-Dexamethasone-Platinum (R-GDP) With or Without Selinexor in Patients With Relapsed/Refractory Diffuse Large B-cell Lymphoma,TERMINATED
 NCT04473937,related,"rule: CAR-T mentioned, not an intervention",Radiation Post-CAR T in Refractory Lymphoma,TERMINATED
 NCT04474067,related,rule: observational study of CAR-T,COVID-19 - Cytokine Storm,UNKNOWN
 NCT04488354,related,"manual: read by hand: concerns CAR-T patients or mentions CAR-T, but the study gives no CAR-T product",Long-term Follow-up Study for Patients Treated With CLBR001 CAR-T,COMPLETED
@@ -158,6 +158,7 @@ NCT05237986,related,rule: observational study of CAR-T,Cognitive Aftereffects of
 NCT05256641,related,"rule: CAR-T mentioned, not an intervention",Acalabrutinib Maintenance for the Treatment of Patients With Large B-cell Lymphoma,RECRUITING
 NCT05270096,related,rule: observational study of CAR-T,International Leukemia Target Board,RECRUITING
 NCT05286164,related,"rule: CAR-T mentioned, not an intervention",Eltrombopag Treatment in Patients With Prolonged BM Toxicity After CART,UNKNOWN
+NCT05294367,related,"rule: CAR-T mentioned, not an intervention",Dietary and Topical Magnesium Replacement or Supplementation in Patients With Lymphoma,RECRUITING
 NCT05306080,related,"rule: CAR-T mentioned, not an intervention",Tadekinig Alfa (IL-18BP) Rescue Therapy for CAR T Cell Related Cytokine Release Syndrome (CRS) and HLH-like Syndrome,RECRUITING
 NCT05332054,related,rule: observational study of CAR-T,Long-Term Follow-up Study,ENROLLING_BY_INVITATION
 NCT05336383,related,"rule: CAR-T mentioned, not an intervention",Phase II Study of Salvage Radiation Treatment After B-cell Maturation Antigen Chimeric Antigen Receptor T-cell Therapy for Relapsed Refractory Multiple Myeloma,ACTIVE_NOT_RECRUITING
@@ -234,7 +235,7 @@ NCT06126341,related,rule: observational study of CAR-T,A Study to Identify Barri
 NCT06142175,related,rule: observational study of CAR-T,Relmacabtagene Autoleucel in Patients With LBCL,UNKNOWN
 NCT06142188,related,rule: observational study of CAR-T,Relmacabtagene Autoleucel in Hematologic Malignancies,NOT_YET_RECRUITING
 NCT06144151,related,rule: observational study of CAR-T,A Pilot Study for Pupillary Assessment to Predict CAR-T Related Neurotoxicity,RECRUITING
-NCT06156774,related,rule: observational study of CAR-T,SARcopenia and Simplified Geriatric Assessment in Lymphoma Patients Undergoing CAR-T Cell Therapy: the FIL_SAR-CAR Project,RECRUITING
+NCT06156774,related,rule: observational study of CAR-T,SARcopenia and Simplified Geriatric Assessment in Lymphoma Patients Undergoing CAR-T Cell Therapy: the FIL_SAR-CAR Project,ACTIVE_NOT_RECRUITING
 NCT06167785,related,"rule: CAR-T mentioned, not an intervention",A Study to Evaluate Zanubrutinib and Tislelizumab in Progressive Lymphoma Post CAR-T,RECRUITING
 NCT06179888,related,"rule: CAR-T mentioned, not an intervention",Iberdomide Versus Observation Off Therapy After Idecabtagene Vicleucel CAR-T for Multiple Myeloma,SUSPENDED
 NCT06208878,related,rule: observational study of CAR-T,A Long-term Follow-up Study of Subjects Who Received CRISPR CAR T Cellular Therapies,ENROLLING_BY_INVITATION
@@ -252,6 +253,7 @@ NCT06336395,related,"rule: CAR-T mentioned, not an intervention",Ma-Spore ALL 20
 NCT06339255,related,rule: observational study of CAR-T,Italian Observational Study on CAR-T Therapy for Lymphoma,RECRUITING
 NCT06350994,related,rule: observational study of CAR-T,Early Assessment of Cardiac Function After Treatment With CAR-T Cells,RECRUITING
 NCT06352242,related,"manual: read by hand: concerns CAR-T patients or mentions CAR-T, but the study gives no CAR-T product",Is Trogocytosis a Predictive Marker of CAR-T Cell Response in Diffuse Large B-cell Lymphoma?,RECRUITING
+NCT06357754,related,rule: observational study of CAR-T,Transgene And Applicable Insertional Mutagenesis in Qualifying Events After Bristol-Myers Squibb Gene-Modified Cell Therapy,RECRUITING
 NCT06369389,related,rule: observational study of CAR-T,Real-life Management of Patients Eligible for CAR-T Cell Therapy,RECRUITING
 NCT06369935,related,rule: observational study of CAR-T,A Real World Study of Equecabtagene Autoleucel in Subjects With Relapsed and Refractory Multiple Myeloma.,NOT_YET_RECRUITING
 NCT06377202,related,rule: observational study of CAR-T,Long-Term Follow-Up Safety Study of Subjects Treated with SynKIR-110 in Cancer Studies,WITHDRAWN
@@ -364,7 +366,7 @@ NCT07509450,related,"rule: CAR-T mentioned, not an intervention",Fecal Microbiot
 NCT07524816,related,rule: observational study of CAR-T,Real World Practice With Academic Anti CD19 CAR-T Cell Therapy in Relapse/Refractory B-cell Lymphoma,RECRUITING
 NCT07532525,related,"rule: CAR-T mentioned, not an intervention",Pomalidomide After CAR T-cell Therapy for the Treatment of Relapsed or Refractory CD19+ B-cell Leukemia or Lymphoma,RECRUITING
 NCT07538856,related,rule: observational study of CAR-T,Safety and Efficacy of CT0494BCP in Participants With Advanced Gastric/Esophagogastric Junction Adenocarcinoma,NOT_YET_RECRUITING
-NCT07542678,related,"manual: read by hand: concerns CAR-T patients or mentions CAR-T, but the study gives no CAR-T product",Double-T - Improving Outcomes in High-risk 2nd Line Relapsed/Refractory Large B-Cell Lymphoma Patients Eligible for CAR-T-cell Therapy With a Glofitamab-based Induction and Consolidation Concept,NOT_YET_RECRUITING
+NCT07542678,related,"manual: read by hand: concerns CAR-T patients or mentions CAR-T, but the study gives no CAR-T product",Double-T - Improving Outcomes in High-risk 2nd Line Relapsed/Refractory Large B-Cell Lymphoma Patients Eligible for CAR-T-cell Therapy With a Glofitamab-based Induction and Consolidation Concept,RECRUITING
 NCT07564219,related,"rule: CAR-T mentioned, not an intervention",BEAM-MM - β-Hydroxybutyrate-Enhanced Adaptive Immunity in Multiple Myeloma,RECRUITING
 NCT07577583,related,rule: observational study of CAR-T,Long-term Follow-up (LTFU) of Participants Who Received Azer-Cel,RECRUITING
 NCT07594496,related,rule: observational study of CAR-T,Prevalence and Clinical Manifestations of Cannabis Withdrawal in Hospitalized Patients With Hematological Malignancies Undergoing Bone Marrow Transplant (BMT) or Chimeric Antigen Receptor T-Cell (CAR-T) Therapy,ENROLLING_BY_INVITATION
@@ -413,6 +415,8 @@ NCT07938866,related,rule: observational study of CAR-T,Genomic Predictors of Res
 NCT07941180,related,rule: observational study of CAR-T,BTK Inhibitor-Containing Bridging Therapy and CAR-T Outcomes in R/R LBCL,NOT_YET_RECRUITING
 NCT07957313,related,"rule: CAR-T mentioned, not an intervention",Baricitinib Prophylaxis for IEC-Associated Toxicities in Patients With Multiple Myeloma Receiving Commercial Cilta-Cel,NOT_YET_RECRUITING
 NCT07963761,related,rule: observational study of CAR-T,Analysis of the Relationship Between in Vitro Proliferation Capacity and the in Vivo Expansion of Anti-CD19 CAR T-cells,NOT_YET_RECRUITING
+NCT07971561,related,rule: observational study of CAR-T,CAR Tcell Impact on Fertilitity,RECRUITING
+NCT07983807,related,rule: observational study of CAR-T,Precision Targeting of Hairy Cell Leukemia Using Chimeric Antigen Receptor T Cells,ACTIVE_NOT_RECRUITING
 NCT00104858,unrelated,rule: CAR-T only in eligibility or not at all,"Fludarabine Phosphate, Radiation Therapy, and Rituximab in Treating Patients Who Are Undergoing Donor Stem Cell Transplant Followed by Rituximab for High-Risk Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",COMPLETED
 NCT00880594,unrelated,rule: CAR-T only in eligibility or not at all,Irritable Bowel Syndrome (IBS) Functional Magnetic Resonance Imaging (fMRI) With Desipramine,TERMINATED
 NCT00917813,unrelated,rule: CAR-T only in eligibility or not at all,A Study of Anti-HIV Monoclonal Antibody KD-247,COMPLETED
@@ -535,7 +539,7 @@ NCT06370026,unrelated,manual: read by hand: not a CAR-T study,KSD-101 Therapy fo
 NCT06370403,unrelated,manual: read by hand: not a CAR-T study,Effects of Head and Neck Cooling and Heating on Fatigue in Multiple Sclerosis and Healthy Men,COMPLETED
 NCT06382909,unrelated,rule: CAR-T only in eligibility or not at all,Effect of Probiotic Compound K11T e K11TMax in ASD,COMPLETED
 NCT06395103,unrelated,manual: read by hand: not a CAR-T study,Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01),RECRUITING
-NCT06399107,unrelated,manual: read by hand: not a CAR-T study,Investigation Into the Use of BAH243 Lentiviral Vector for Gene Therapy in Treating Sickle Cell Disease,UNKNOWN
+NCT06399107,unrelated,manual: read by hand: not a CAR-T study,Investigation Into the Use of BAH243 Lentiviral Vector for Gene Therapy in Treating Sickle Cell Disease,RECRUITING
 NCT06413316,unrelated,"rule: observational, CAR-T not its subject",ABC-CT Pre-School Feasibility Study,COMPLETED
 NCT06413927,unrelated,rule: CAR-T only in eligibility or not at all,Driver Education Research Study,RECRUITING
 NCT06414278,unrelated,"rule: observational, CAR-T not its subject",Evaluation of Early Identification of Cognitive Side Effects of Immunotherapy,ACTIVE_NOT_RECRUITING
@@ -560,6 +564,7 @@ NCT07065344,unrelated,"rule: observational, CAR-T not its subject","A Multicente
 NCT07066436,unrelated,manual: read by hand: not a CAR-T study,ImmunoMRI for Assessment of Tumor-associated Macrophages,NOT_YET_RECRUITING
 NCT07104708,unrelated,rule: CAR-T only in eligibility or not at all,"Effects of Systematic Exercise Training on Core Symptoms, Executive Function and Brain Function in Children With ASD",NOT_YET_RECRUITING
 NCT07115446,unrelated,rule: CAR-T only in eligibility or not at all,Phase Ib Study of HS-20093+HRS-5041 in Patients With Advanced Prostate Cancer,RECRUITING
+NCT07122492,unrelated,rule: CAR-T only in eligibility or not at all,"A Targeted Electronic Health Approach to Reduce Fear of Recurrence in Breast Cancer Survivors, The FoRtitude Trial",RECRUITING
 NCT07148817,unrelated,rule: CAR-T only in eligibility or not at all,Impact of Earplugs on Mechanisms of Noise-Related Cardiovascular Disease,RECRUITING
 NCT07163091,unrelated,rule: CAR-T only in eligibility or not at all,Bracing After Ankle Fracture,RECRUITING
 NCT07204496,unrelated,"rule: observational, CAR-T not its subject","A Clinical Study on the Safety, Tolerance, and Preliminary Efficacy of γδ-T Cell Injection in the Treatment of Advanced Bladder Cancer",NOT_YET_RECRUITING
@@ -575,8 +580,8 @@ NCT07424157,unrelated,"rule: observational, CAR-T not its subject",Long-Term Fol
 NCT07426315,unrelated,manual: read by hand: not a CAR-T study,Innovative Methodologies for Neuroplasticity in Developmental Age With the Use of Virtual Reality,RECRUITING
 NCT07441083,unrelated,manual: read by hand: not a CAR-T study,Efficacy and Safety of Shatavari Root Extract in Women's Sexual Wellness,RECRUITING
 NCT07558057,unrelated,"rule: observational, CAR-T not its subject",Cognitive Impairment in Patients Undergoing Cell- and Antibody-based Immunotherapies for Haematological Malignancies: The COGNITOX Study,NOT_YET_RECRUITING
-NCT07570381,unrelated,"rule: observational, CAR-T not its subject",Biomarkers of ASD/ADHD and Factors Affecting Anxiety and Depression in Children and Young Adults,NOT_YET_RECRUITING
-NCT07646873,unrelated,manual: read by hand: not a CAR-T study,PET-Enabled Dual-Energy CT in Multiple Myeloma,NOT_YET_RECRUITING
+NCT07570381,unrelated,"rule: observational, CAR-T not its subject",Biomarkers of ASD/ADHD and Factors Affecting Anxiety and Depression in Children and Young Adults,RECRUITING
+NCT07646873,unrelated,manual: read by hand: not a CAR-T study,PET-Enabled Dual-Energy CT in Multiple Myeloma,RECRUITING
 NCT07652476,unrelated,"rule: observational, CAR-T not its subject",Neurocognitive Assessment in Long-Term Survivors of Lymphoma,NOT_YET_RECRUITING
 NCT07682766,unrelated,"rule: observational, CAR-T not its subject","BioMArkeRs of INflammation, Infection, and Immunity in the Critical Area (MARINA): the Use of Inflammatory and Immunity Biomarkers as Early Predictors of Clinical Severity, Organ Damage, Response to Treatment, and Infectious Complications in Patients Admitted to the Critical Care Area.",RECRUITING
 NCT07749976,unrelated,manual: read by hand: not a CAR-T study,"GRACE: A Phase 1/2a Study of VTRU200 in Relapsed/Refractory AML, High-risk MDS, DLBCL Post CART Failure and Advanced Solid Tumors",NOT_YET_RECRUITING
@@ -584,3 +589,4 @@ NCT07804199,unrelated,rule: CAR-T only in eligibility or not at all,taVNS in Vet
 NCT07814261,unrelated,rule: CAR-T only in eligibility or not at all,Implementation Study With Embedded RCT of a Digital System of Parenting Support Within Government Services in South Africa,ACTIVE_NOT_RECRUITING
 NCT07831395,unrelated,manual: read by hand: not a CAR-T study,"Rituximab, Pirtobrutinib, Lisaftoclax and Liposomal Mitoxantrone for for Richter Syndrome Transformed From CLL",NOT_YET_RECRUITING
 NCT07883330,unrelated,"rule: observational, CAR-T not its subject",Unraveling Dynamics and Clinical Impact of Tregs in Allogeneic HSCT With PTCy,NOT_YET_RECRUITING
+NCT07988877,unrelated,rule: CAR-T only in eligibility or not at all,Intermittent Theta-Burst Stimulation Over Right Superior Temporal Sulcus for Children With Autism Spectrum Disorder,NOT_YET_RECRUITING
